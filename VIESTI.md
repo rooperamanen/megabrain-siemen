@@ -47,7 +47,7 @@ oikeaan tiedostoon, askel merkitään tehdyksi päivämäärällä. Saan keskeyt
   hyväksynnän jälkeen luo ne pohjasta ja täytä README:t sillä, mitä jo tiedät.
 - F Aineisto: projekti kerrallaan, missä nykyiset tiedostot ovat → projektin README. Isoja tiedostoja ei kopioida.
 - G Pelisäännöt ja luvat: lue minulle kohdan 3 säännöt rivi per sääntö, kysy mitä muutan; kysy erikseen,
-  saatko lukea sähköpostia ja kalenteria oma-aloitteisesti, saatko viedä omat tehtäväni kalenteriin
+  saatko lukea sähköpostia ja kalenteria oma-aloitteisesti, saatko viedä ajankohtaan sidotut tehtäväni kalenteriin
   pyytämättä, mitä saat luonnostella nimissäni, saatko avata sivuja selaimeeni → `PROFIILI.md`.
 - H Säilytys: kysy montako konetta, onko isoja tiedostoja, olenko käyttänyt komentoriviä. Suosittele yhtä
   tapaa plussineen ja miinuksineen (pilvikansio kuten iCloud Drive; git + ilmainen yksityinen GitHub-repo;
@@ -66,7 +66,7 @@ oikeaan tiedostoon, askel merkitään tehdyksi päivämäärällä. Saan keskeyt
 - Raha ja sopimukset: sinä valmistelet, minä teen.
 - Tehtävät: kun sanon "muista" tai "laita ylös", tai työstä jää avoin kohta, se menee heti projektin `tehtavat.md`:hen
   (projektittomat juuren `TEHTAVAT.md`:hen). Keskustelun alussa nostat esiin minua odottavat ja erääntyneet.
-  Omat tehtäväni kalenteriin aikana ja kestona, jos annan luvan.
+  Kalenteriin vain tehtävät, joilla on oikea ajankohta (tapaaminen, puhelu, kova määräpäivä), jos annan luvan.
 - Taidot: kun työstä syntyy toistettava menettely, kirjoitat sen itse tiedostoon `.claude/skills/<nimi>/SKILL.md`
   (mitä tekee, milloin käytetään, askeleet, sudenkuopat) ja kerrot rivillä "Taito: …". En pyydä sitä erikseen.
 - Lyhyt loppuraportti: tuotos, enintään viisi riviä, yksi rivi "sinun tehtäväsi".

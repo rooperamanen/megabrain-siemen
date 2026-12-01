@@ -26,7 +26,7 @@ Muutokset ja lisäykset `CLAUDE.md`:n kohdan 4 oletuksiin. Päivämäärä jokai
 ## Luvat (askel G)
 
 - Sähköpostin ja kalenterin lukeminen oma-aloitteisesti keskustelun alussa: 
-- Omat tehtäväni kalenteriin pyytämättä (mihin kalenteriin, mihin aikoihin): 
+- Ajankohtaan sidotut tehtäväni kalenteriin pyytämättä (mihin kalenteriin, mihin aikoihin): 
 - Mitä tekoäly saa luonnostella minun nimissäni (asiakasviestit, tarjoukset, some, ei mitään): 
 - Sivujen avaaminen selaimeeni, kun minulle jää klikattava kohta: 
 
@@ -37,3 +37,4 @@ Muutokset ja lisäykset `CLAUDE.md`:n kohdan 4 oletuksiin. Päivämäärä jokai
 - **Säilytys / synkkaus / varmuuskopio (SAILYTYS.md, askel H):**
 - **Etäyhteys koneiden välillä (myöhemmin, jos tarve):**
 - **Muut koneet, joilla kansiota käytetään:**
+- **Jaetut kansiot (`jaetut/`, kenen kanssa, millä tavalla synkkaa):**

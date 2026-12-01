@@ -73,7 +73,7 @@ muuttaa tai lisää. Kirjaa muutokset `PROFIILI.md`:n kohtaan "Työtavat". Kysy 
 ja kirjaa `PROFIILI.md`:n kohtaan "Luvat":
 
 1. Saako tekoäly lukea sähköpostia ja kalenteria oma-aloitteisesti keskustelun alussa?
-2. Saako tekoäly viedä omistajan omat tehtävät kalenteriin pyytämättä (aika + kesto)? Mihin kalenteriin, mihin kellonaikoihin?
+2. Saako tekoäly viedä kalenteriin pyytämättä ne omistajan tehtävät, joilla on oikea ajankohta (tapaaminen, puhelu, kova määräpäivä)? Mihin kalenteriin, mihin kellonaikoihin? Muut tehtävät pysyvät listassa.
 3. Millaisia viestejä tekoäly saa luonnostella omistajan nimissä (asiakasviestit, tarjoukset, some, ei mitään)?
 4. Saako tekoäly avata sivuja omistajan selaimeen (Claude in Chrome), kun hänelle jää klikattava kohta?
 
@@ -96,6 +96,10 @@ lähin vaihtoehto yhdellä rivillä. Omistaja päättää. Toteuta valinta:
 Kirjaa tapa, polku ja muut koneet `PROFIILI.md`:n kohtaan "Tekniikka". Huomauta, ettei tekoälyn oma
 muisti kulje koneelta toiselle. Jos omistaja haluaa etäyhteyden koneiden välille, kirjaa se
 `TEHTAVAT.md`:hen myöhemmäksi (`SAILYTYS.md`, Etäyhteys), ei nyt.
+
+Kysy lopuksi yhdellä kysymyksellä, onko joku, jonka kanssa omistaja haluaa jakaa osan kontekstista (puoliso,
+työpari, tiimi). Jos on, kirjaa `TEHTAVAT.md`:hen "jaettu kansio <kenen kanssa>" ja kerro, että se tehdään
+erikseen `jaetut/README.md`:n mukaan, kun oma megabrain on ensin käytössä. Ei perusteta käyttöönoton aikana.
 
 ## I. Ensimmäinen oikea tehtävä `[ ]`
 

@@ -1,3 +1,6 @@
 .DS_Store
 Thumbs.db
 *.tmp
+
+# Jaetut kansiot synkkaavat omina jakoinaan (jaetut/README.md)
+/jaetut/*/

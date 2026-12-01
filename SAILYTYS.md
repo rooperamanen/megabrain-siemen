@@ -33,7 +33,7 @@ plussineen ja miinuksineen, ei listaa kaikkea. Omistaja päättää. Valinta kir
 - **1 kone, haluaa historian tai tekoäly saa hoitaa tekniikan:** B. Tekoäly tekee `git init`, commitit ja GitHub-remote-ohjeen.
 - **2+ konetta, pelkkä teksti:** B (pilvikansio toimii myös, mutta ristiriitakopiot ja muisti sekoittavat).
 - **2+ konetta ja isot tiedostot:** D: `megabrain/` gitillä, media omaan Syncthing-kansioon (esim. `~/media-sync/`), ja megabrainiin vain polut. Jos git tuntuu liialta: C kaikelle + versiointi päälle + Time Machine.
-- **Tiimi tai kumppani tarvitsee osan aineistosta:** jaettava osa omaksi kansioksi (oma repo tai oma Syncthing-jako), ei koko megabrain.
+- **Puoliso, tiimi tai kumppani tarvitsee osan aineistosta:** jaettava osa omaksi kansioksi `jaetut/<NIMI>/` (oma repo tai oma Syncthing-jako), ei koko megabrain. Ohje `jaetut/README.md`.
 
 ## Etäyhteys toiselta koneelta
 

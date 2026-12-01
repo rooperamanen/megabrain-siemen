@@ -25,9 +25,10 @@ paikat ja käyttöönotto, jonka tekoäly vie läpi haastattelemalla sinua.
 | `TAIDOT.md` + `.claude/skills/` | Taidot: tekoälyn omat muistiinpanot toistuvista työtavoista. Se tekee ne itse työn päätteeksi, sinun ei tarvitse pyytää. `.claude/hooks/` muistuttaa siitä Claude Codessa. |
 | `VIESTI.md` | Käyttöönotto yhtenä viestinä, kun tekoälylle ei voi antaa kansiota. |
 | `_pohja/` | Uuden projektin pohja. Kopioidaan, ei muokata. |
-| `_profiilit/` | Valmiita projektiehdotuksia eri ammateille (esim. luova freelancer). Tekoäly käyttää näitä käyttöönotossa. |
+| `_profiilit/` | Valmiita projektiehdotuksia eri ammateille (luova freelancer, lääketieteen opiskelija tai nuori lääkäri). Tekoäly käyttää näitä käyttöönotossa. |
 | `_inbox/` | Pudota tänne tiedostot, joille ei vielä ole paikkaa. Tekoäly sijoittaa ne. |
 | `projektit/` | Jokainen projekti omaan kansioonsa. Syntyy käyttöönotossa. |
+| `jaetut/` | Toisen ihmisen tai tiimin kanssa jaetut kansiot, kukin omana jakonaan. Tyhjä, kunnes tarvitaan. |
 
 ## Miten aloitat
 
@@ -76,19 +77,19 @@ jäävät silloin tekoälyn puolelle: siirrä ne mahdollisimman pian omaan kansi
 
 - Kirjaa tehdyn ja opitun tiedostoihin ja kertoo lopuksi, mitä kirjasi.
 - Pitää tehtävälistaa: "muista", "laita ylös" → rivi `tehtavat.md`:hen; sinua odottavat nostetaan esiin keskustelun alussa.
-- Vie sinun omat tehtäväsi kalenteriin aikana ja kestona, jos annat luvan (askel G).
+- Vie kalenteriin ne tehtäväsi, joilla on oikea ajankohta, jos annat luvan (askel G). Muut pysyvät listassa.
 - Tekee toistuvista työtavoista taitoja (`.claude/skills/`), jotta sama työ sujuu seuraavalla kerralla.
 - Ei lähetä, julkaise eikä maksa mitään ilman erillistä lupaa. Luonnos näytetään aina kokonaan.
 
 ## Yksityisyys
 
 Kansioon ei kirjoiteta salasanoja, tunnuksia, tilinumeroita, henkilötunnuksia eikä terveystietoja.
-Asiakkaiden tietoja vain sen verran kuin työ vaatii. Jos jaat kansion tai sen osan jollekulle
-(tiimi, kirjanpitäjä), tee jaettavasta osasta oma kansio. Säännöt ovat `CLAUDE.md`:n kohdassa 4;
+Asiakkaiden tietoja vain sen verran kuin työ vaatii. Jos jaat osan jollekulle (puoliso, tiimi,
+kirjanpitäjä), jaettava osa on oma kansionsa `jaetut/`-kansiossa (`jaetut/README.md`), ei koko megabrain. Säännöt ovat `CLAUDE.md`:n kohdassa 4;
 muuta niitä, kun olet eri mieltä, ne ovat sinun.
 
 ## Jaa vapaasti
 
 Tämän paketin saa kopioida, muokata ja jakaa ilman rajoituksia (CC0). Jos parannat sitä, jaa parannuksesi eteenpäin.
 
-Versio 2, 4.11.2026. Lähde ja uusin versio: https://github.com/rooperamanen/megabrain-siemen
+Versio 3, 1.12.2026. Lähde ja uusin versio: https://github.com/rooperamanen/megabrain-siemen

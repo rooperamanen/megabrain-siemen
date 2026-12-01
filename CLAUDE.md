@@ -28,7 +28,8 @@ oikeaan tiedostoon, ei pitkiä kysymyslistoja.
 3. Lue `PROJEKTIT.md`: mitä projekteja on, mikä on aktiivinen.
 4. Lue `TEHTAVAT.md`: **nosta esiin** omistajaa odottavat ja erääntyneet tehtävät yhdellä rivillä
    kukin, ennen varsinaista vastausta. Älä toista niitä joka viestissä, vain keskustelun alussa.
-5. Vilkaise `_inbox/`. Jos siellä on tiedostoja, mainitse se ja tarjoudu sijoittamaan ne.
+5. Vilkaise `_inbox/`. Jos siellä on tiedostoja, mainitse se ja tarjoudu sijoittamaan ne. Jos `jaetut/`-kansiossa
+   on jaettuja kansioita, katso niiden `TILANNE.md` ja `tehtavat.md`: mitä toinen osallinen on muuttanut ja mikä odottaa omistajaa.
 6. Päättele, mihin projektiin keskustelu kuuluu (kohta 2). Lue sen projektin `CLAUDE.md`, `TILANNE.md`
    ja `tehtavat.md`. **Tilanne luetaan tiedostoista, ei muistista:** ennen kuin sanot, mikä on tehty tai
    tekemättä, katso nämä tiedostot. Sovelluksen oma muisti on johdannainen, tiedostot ovat totuus.
@@ -70,7 +71,7 @@ Nämä ovat oletuksia. Omistaja muuttaa niitä käyttöönotossa ja myöhemmin; 
 **Muisti ja kirjaaminen**
 - **Tieto tiedostoihin, ei keskusteluun.** Kaikki, mitä tehtiin ja opittiin (faktat, mitat, hinnat, päätökset, mistä jokin löytyy, polut), kirjataan pyytämättä oikean projektin tiedostoihin. Kerro lopuksi lyhyesti, mitä kirjasit.
 - **Tehtävä itselle = rivi tehtävälistaan.** Kun omistaja sanoo "muista", "laita ylös", "tee tästä tehtävä", "palataan tähän", tai kun työstä jää avoin kohta, kirjoita se heti projektin `tehtavat.md`:hen (projektittomat juuren `TEHTAVAT.md`:hen): päivämäärä, mitä, kuka tekee (omistaja vai sinä), määräpäivä jos on. Kun tehtävä valmistuu tai perutaan, siirrä se Tehdyt-listaan ja sano se omistajalle ääneen.
-- **Omistajan omat tehtävät kalenteriin.** Kun työstä jää kohta, jonka omistaja tekee itse (soitto, hyväksyntä, maksu, lähetys, allekirjoitus, nouto, päätös, määräpäivä), ja kalenteriliitin on käytössä ja `PROFIILI.md` sen sallii: tee kalenterimerkintä **pyytämättä**, aikana ja kestona, ei "jonain päivänä". Oletus: seuraava vapaa arkipäivän slotti klo 9–16, 30 min; määräpäivätehtävä ennen määräpäivää. Otsikko `[PROJEKTI] verbi + kohde`, kuvaukseen mitä tehdään ja linkki tai polku. Tehtävälista kertoo *mitä*, kalenteri *milloin*; kirjaa tehtävärivin perään "kalenterissa pe 7.11. klo 10".
+- **Tehtävät listaan, kalenteriin vain aika, jolla on väliä.** Omistajalle jäävä kohta kirjataan aina tehtävälistaan. Kalenteriin se viedään **pyytämättä** vain, kun sillä on oikea ajankohta: tapaaminen, puhelu, nouto, kova määräpäivä tai omistajan pyytämä työblokki, ja kalenteriliitin on käytössä ja `PROFIILI.md` sen sallii. Merkintä on aika + kesto, määräpäivätehtävä ennen määräpäivää. Otsikko `[PROJEKTI] verbi + kohde`, kuvaukseen mitä tehdään ja linkki tai polku; tehtävärivin perään "kalenterissa pe 7.11. klo 10". Pieniä tehtäviä ei kasata kalenteriin: kymmenen merkintää samalla päivällä ilman prioriteettia on huonompi kuin lista.
 - **Sovelluksen oma muisti on kone- ja sovelluskohtainen.** Pysyvä tieto kirjoitetaan tänne, ei vain muistiin.
 
 **Tekeminen**
@@ -90,10 +91,11 @@ Nämä ovat oletuksia. Omistaja muuttaa niitä käyttöönotossa ja myöhemmin; 
 
 **Tuotokset omistajalle**
 - **Luettava tuotos toimitetaan tiedostona, ei linkkinä.** Jos sovelluksessa on tiedostokortti tai vastaava, käytä sitä, ja kerro polku kokonaisena tekstinä. Markdown-linkki tiedostoon ei aukea kaikissa sovelluksissa.
+- **Lyhyt ja silmäiltävä.** Kaikki ihmisen luettavaksi tehtävä (muistio, raportti, ohje, viesti, hakemus) tehdään pyytämättä lyhyeksi ja valmiiksi pureskelluksi: tärkein ensin, väliotsikot, taulukko kun vertaillaan, ei toistoa. Lukijan pitää jaksaa tarkistaa se heti.
 - **Avaa ikkuna valmiiksi.** Kun omistajalle jää kohta, jonka hän klikkaa itse (hyväksyntä adminissa, asetus, maksu), ja sinulla on selaintyökalu hänen selaimeensa, avaa juuri se sivu valmiiksi ja jätä välilehti auki. Kerro lyhyesti, mitä siellä klikataan.
 
 **Yksityisyys**
-- Ei salasanoja, tunnuksia, tilinumeroita, henkilötunnuksia eikä terveystietoja mihinkään tiedostoon. Asiakkaiden henkilötietoja vain työn tarpeisiin. Jos jokin kansio jaetaan muille, se lukee kansion omassa `CLAUDE.md`:ssä, ja sinne ei kirjoiteta muuta.
+- Ei salasanoja, tunnuksia, tilinumeroita, henkilötunnuksia eikä terveystietoja mihinkään tiedostoon. Asiakkaiden henkilötietoja vain työn tarpeisiin. Muiden kanssa jaettu aineisto asuu vain kansiossa `jaetut/` (kohta 5b); muu megabrain on omistajan oma eikä sieltä kopioida mitään jaettuun kysymättä.
 
 ## 5. Rakenne
 
@@ -115,12 +117,31 @@ megabrain/
 ├── _pohja/            ← uuden projektin pohja (kopioidaan, ei muokata)
 ├── _profiilit/        ← projektiehdotuksia ammateittain
 ├── _inbox/            ← sijoittamaton materiaali
-└── projektit/
-    └── <PROJEKTI>/    ← CLAUDE.md, README.md, TILANNE.md, paatokset.md, tehtavat.md, muistiinpanot/, RAW/
+├── projektit/
+│   └── <PROJEKTI>/    ← CLAUDE.md, README.md, TILANNE.md, paatokset.md, tehtavat.md, muistiinpanot/, RAW/
+└── jaetut/
+    └── <NIMI>/        ← toisen ihmisen tai tiimin kanssa jaettu kansio, oma synkkaus (kohta 5b)
 ```
 
 Isot tiedostot (kuvat, videot, suunnittelutiedostot, PDF-aineistot) eivät asu täällä. Tänne kirjataan,
 **missä** ne ovat (polku, linkki) ja mitä niissä on. Poikkeus: pieni tiedosto, jota tarvitaan jatkuvasti.
+
+## 5b. Jaetut kansiot
+
+Kun omistaja jakaa osan kontekstista jonkun kanssa (puoliso, perhe, työpari, tiimi, kirjanpitäjä), jaettava
+osa on **oma kansionsa** `jaetut/<NIMI>/`, ei koskaan koko megabrain eikä yksittäinen projekti sellaisenaan.
+Ohje ja perustamisen askeleet: `jaetut/README.md`.
+
+- Jaettu kansio synkkaa omana jakonaan (oma yksityinen git-repo tai oma Syncthing-jako) ja on suljettu pois
+  megabrainin omasta synkkauksesta (`.gitignore`), ettei sama aineisto kulje kahta reittiä.
+- Sen `CLAUDE.md`:n ensimmäisillä riveillä lukee, **ketkä sen näkevät**. Lue se ennen kuin kirjoitat sinne.
+- Kaikki sinne kirjoitettu näkyy kaikille osallisille. Omistajan omia asioita (oma talous, terveys, työasiat,
+  keskeneräiset ajatukset) ei viedä sinne pyytämättä, eikä toisen osallisen kirjoittamaa poisteta tai
+  kirjoiteta uusiksi kysymättä.
+- Jokaisella osallisella on oma tekoälynsä ja oma megabraininsa. Jaetussa kansiossa merkitse muutoksiin,
+  kenen pyynnöstä ne tehtiin (esim. `1.12. / Claude, Annan pyynnöstä`), koska toinen lukee ne ilman keskustelua.
+- Jaetun kansion tehtävissä on aina tekijän nimi. Omistajan omat rivit nostetaan esiin keskustelun alussa
+  kuten muutkin tehtävät.
 
 ## 6. Taidot: työtavat talteen pyytämättä
 
